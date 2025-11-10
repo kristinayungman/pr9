@@ -1,0 +1,4 @@
+﻿  pr9_parent.cpp
+C:\Юнгман\pr9_parent\pr9_parent\pr9_parent.cpp(178,41): warning C4311: приведение типов: усечение указателя из "HANDLE" в "int"
+C:\Юнгман\pr9_parent\pr9_parent\pr9_parent.cpp(178,41): warning C4302: приведение типов: усечение из "HANDLE" к "int"
+  pr9_parent.vcxproj -> C:\Юнгман\pr9_parent\x64\Debug\pr9_parent.exe
